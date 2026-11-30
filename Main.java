@@ -1,3 +1,6 @@
+import java.util.ArrayList;
+import java.util.List;
+
 import javafx.application.Application;
 import javafx.scene.Scene;
 import javafx.scene.control.Button;
@@ -8,6 +11,7 @@ public class Main extends Application {
 
     @Override
     public void start(Stage primaryStage) {
+        List<Hotel> hotels = new ArrayList<>();
 
         // ====================
         // Stanley - Save button funcetionality
