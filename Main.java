@@ -1,3 +1,4 @@
+import java.util.List;
 import javafx.application.Application;
 import javafx.scene.Scene;
 import javafx.scene.control.Button;
@@ -8,6 +9,12 @@ public class Main extends Application {
 
     @Override
     public void start(Stage primaryStage) {
+
+        // Load hotels from the text file
+        List<Hotel> hotels = HotelLoader.loadHotels("Hotels.txt");
+
+        // Eton - Display both sorting orders
+        HotelSorter.displaySortedHotels(hotels);
 
         // ====================
         // Stanley - Save button funcetionality
