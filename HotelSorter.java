@@ -14,7 +14,7 @@ public class HotelSorter {
     // Sort hotels from lowest to highest price //
     public static void sortByPrice(List<Hotel> hotels) {
         Comparator<Hotel> priceComparator =
-                Comparator.comparingDouble(Hotel::getHotelPrice);
+                Comparator.comparingDouble(Hotel::getPricePerNight);
 
         Collections.sort(hotels, priceComparator);
     }
@@ -22,11 +22,7 @@ public class HotelSorter {
     // Print hotel information to the console //
     public static void printHotels(List<Hotel> hotels) {
         for (Hotel hotel : hotels) {
-            System.out.println(
-                hotel.getHotelName() + " | " +
-                hotel.getStarRating() + " Stars | $" +
-                String.format("%.2f", hotel.getHotelPrice())
-            );
+            System.out.println(hotel);
         }
     }
 
